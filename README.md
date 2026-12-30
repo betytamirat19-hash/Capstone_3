@@ -42,4 +42,4 @@ https://1drv.ms/v/c/18658f02261ed45f/IQBu5uQ26tO3SKvY53vEUJXaAcDGRLlHLku85uKV2Vt
 
 ## Project Presentation
 
-I will present my report, explain my analysis process, share my findings, and provide recommendations based on the sales data.
+I will present my report.
