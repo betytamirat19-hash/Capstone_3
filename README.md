@@ -39,7 +39,7 @@ Online sales are not included in the East totals because EmporiUm assigns them t
 
 ## Video Demo
 
-PASTE_VIDEO_LINK_HERE
+https://yearuptemp-my.sharepoint.com/:v:/g/personal/btamirat_my_yearupunited_org/IQAFM0AATN--RKaXMqx4Blo8AbIW4NO0MM3Xoy6ZyQKNdag?e=muK4T7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
 
 ## Project Presentation
 
