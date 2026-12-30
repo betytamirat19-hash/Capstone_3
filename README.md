@@ -2,7 +2,7 @@
 
 ## Project Description
 
-This project analyzes sales data for EmporiUm,  virtual student bookstore. Using Power BI, I load, clean and model sales, product and store data, then build an interactive report on sales trends, product categories, state performance and top-selling books for my sales region.
+This project analyzes sales data for EmporiUm. It is virtual student bookstore. Using Power BI, I load, clean and model sales, product and store data, then build an interactive report on sales trends, product categories, state performance and top-selling books for my sales region.
 
 ## Sales Region
 
