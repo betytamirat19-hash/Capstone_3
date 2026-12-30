@@ -38,8 +38,7 @@ The goal is to analyze four years of East region store sales (2022 to 2025) and 
 Online sales are not included in the East totals because EmporiUm assigns them to the West region.
 
 ## Video Demo
-
-https://yearuptemp-my.sharepoint.com/:v:/g/personal/btamirat_my_yearupunited_org/IQAFM0AATN--RKaXMqx4Blo8AbIW4NO0MM3Xoy6ZyQKNdag?e=muK4T7&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+https://1drv.ms/v/c/18658f02261ed45f/IQBu5uQ26tO3SKvY53vEUJXaAcDGRLlHLku85uKV2VtoIdk?e=6O2ln3
 
 ## Project Presentation
 
