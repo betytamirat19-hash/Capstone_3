@@ -6,7 +6,7 @@ This project analyzes sales data for EmporiUm. It is virtual student bookstore. 
 
 ## Sales Region
 
-East: New York and Connecticut
+East: New York and Connecticut (from 2022 to 2025)
 
 ## Tools
 
