@@ -25,7 +25,7 @@ The goal is to analyze four years of East region store sales (2022 to 2025) and 
 2. Which product categories bring in the most sales?
 3. How do sales compare between New York and Connecticut?
 4. What are the top-selling general books, and who are their authors?
-5. Recommendation on what the East sales team should focus on next
+
 
 ## Files
 
